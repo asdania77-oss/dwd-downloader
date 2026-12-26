@@ -1,22 +1,20 @@
 # DWD Downloader
 
-Aplikasi Android download serbaguna oleh **Duha DWDA**. Cukup tempel tautan
-YouTube, TikTok, Facebook, Instagram, dan lain-lain — **pratinjau tampil dulu**
-(thumbnail, judul, sumber, durasi, pilihan format, pemutar pratinjau bila bisa),
-baru ketuk **Download**.
+Aplikasi Android download serbaguna oleh **Duha DWDA**. Cukup tempel tautan YouTube, TikTok, Facebook, Instagram, dan lain-lain — **pratinjau tampil dulu**, baru ketuk **Download**.
 
 ## Fitur
-- Tempel URL otomatis dari clipboard, deteksi platform, bagikan tautan dari aplikasi lain.
+
+- Tempel URL otomatis clipboard, deteksi platform, bagikan tautan dari aplikasi lain.
 - Pratinjau sebelum download: gambar, judul, durasi, format/kualitas, putar pratinjau.
-- Progress, jeda/lanjut, batalkan, resume bila server mendukung.
-- Riwayat unduhan, buka/bagikan/hapus file, simpan ke Download/DwdDownloader.
-- Update + install di dalam aplikasi dari GitHub Releases.
+- Progress, jeda/lanjut, batalkan, resume.
+- Riwayat, buka/bagikan/hapus, Download/DwdDownloader.
+- Bebas tanpa login: resolve tautan share, parse halaman publik, layanan publik per platform, ekstraktor cadangan.
+- Update otomatis dalam aplikasi tanpa browser luar.
 
 ## Batas jujur
-Hanya media publik tanpa login. Konten privat, berbayar/DRM, dan sebagian
-YouTube bisa dibatasi platform. Aplikasi tidak membypass DRM/paywall.
-Unduh hanya konten milikmu / yang kamu punya haknya.
+
+Hanya konten publik. Privat/teman-saja/grup tertutup/berbayar/DRM tidak bisa diambil tanpa login pemiliknya.
 
 ## Install
-Download `DwdDownloader-*.apk` terbaru di Releases, pasang di Android
-(izinkan install dari sumber ini bila diminta).
+
+Download DwdDownloader-*.apk terbaru di Releases.
